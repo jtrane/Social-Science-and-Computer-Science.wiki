@@ -1,6 +1,6 @@
 # Research areas overlapping both CS and SC
 
-[Agent-based modelling](agent-based-modeling)
+[Agent-based modelling](agent-based-modeling.md)
 
 [Computational Social Choice](computational-social-choice.md)
 
