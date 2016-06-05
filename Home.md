@@ -1,4 +1,4 @@
-[Social Science and Computer Science](social-science-and-computer-science.md)
+[Social Science and Computer Science](introduction.md)
 
 Presentation given on June 6, 2016.
 
