@@ -1,10 +1,10 @@
 # What can CS contribute to SC?
 
-
-
 ## Algorithms
 
-[Algorithmic Game Theory](algorithmic-game-theory.md)
+Algorithms and Complexity Theory play an important role in [Algorithmic Game Theory](algorithmic-game-theory.md)[Algorithmic Decision Theory](algorithmic-decision-theory.md) and [Computational Social Choice](computational-social-choice.md)
+
+
 
 ## Semantics of Programming Languages
 
