@@ -2,7 +2,7 @@
 
 There is a long tradition of CS in SC (agent-based modelling, ...) and of SC in CS (HCI, ...). 
 
-Physics mathematics vs computer science mathematics: There is an overlap, but physics maths emphasises more linear algebra and calculus and computer science maths emphasises logic, discrete maths, computability and complexity theory.
+*Physics mathematics vs computer science mathematics* There is an overlap, but physics maths emphasises more linear algebra and calculus and computer science maths emphasises logic, discrete maths, computability and complexity theory.
 
 Physiscs-maths is much more important and successful in SC than CS-maths. But CS-maths has developed an important body of methods and results over the last 60 or so years.
 
