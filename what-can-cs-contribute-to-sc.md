@@ -16,8 +16,7 @@ denotational/axiomatic/operational semantic
 
 modulairty/compositionality
 
-
-## Logic 
+Logic 
 
 algorithms
 
