@@ -1,6 +1,6 @@
 ### Social Sciences and Computer Science
 
-There is a long tradition of CS in SC (agent-based modelling, ...) and of SC in CS (HCI, ...). 
+There is a long tradition of CS in SC (agent-based modelling, ...) and of SC in CS (HCI, ...). But there has been a surge of interest since the millenium.
 
 **Physics mathematics vs computer science mathematics**: 
 
