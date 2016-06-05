@@ -14,5 +14,5 @@ Timely challenge: Explore possibilities of CS-maths in SC.
 
 [Existing research areas that overlap SC and CS](existing-research-areas.md)
 
-The examples above emphasize more algorithms and complexity theory than logic and semantics. What could be specific contributions of logic and semantics?
+The examples above emphasize more algorithms and complexity theory than logic and semantics. What could be specific [contributions of logic and semantics](logic-and-semantics.md)?
 
