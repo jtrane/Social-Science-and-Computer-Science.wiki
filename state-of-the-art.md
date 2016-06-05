@@ -1,4 +1,4 @@
-# Social Sciences and Computer Science, State of the Art?
+## Social Sciences and Computer Science, State of the Art?
 
 There is a long tradition of CS in SC (agent-based modelling, ...) and of SC in CS (HCI, ...). But there has been a surge of interest over the last decade.
 
