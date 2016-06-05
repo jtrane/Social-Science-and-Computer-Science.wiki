@@ -2,10 +2,15 @@
 
 There is a long tradition of CS in SC (agent-based modelling, ...) and of SC in CS (HCI, ...). 
 
-Moreover, since a decade or so, there has been a lot of new ideas and new research directions:
+Physics mathematics vs computer science mathematics: There is an overlap, but physics maths emphasises more linear algebra and calculus and computer science maths emphasises logic, discrete maths, computability and complexity theory.
+
+Physiscs-maths is much more important and successful in SC than CS-maths. But CS-maths has developed an important body of methods and results over the last 60 or so years.
+
+Timely challenge: Explore possibilities of CS-maths in CS.
+
+[Computer science](computer-science.md)
 
 [Existing research areas that overlap SC and CS](existing-research-areas.md)
 
-[What can computer science contribute to other areas of science?](what-can-cs-contribute-to-sc)
+The examples above emphasize more algorithms and complexity theory than logic and semantics. What could be specific contributions of logic and semantics?
 
-[]()
