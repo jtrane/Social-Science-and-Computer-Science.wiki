@@ -9,3 +9,8 @@ Artificial intelligences, machine learning
 Software Engineering
 
 Formal Methods
+
+Logic
+
+Semantics of Programming Languages
+
