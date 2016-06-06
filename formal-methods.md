@@ -8,7 +8,7 @@ Here is a guess.
 
 * Agent based modeling (ABM), multi agent systems (MAS): cellular automata (CA), Boolean nets (BN), artificial neural nets (NN) and evolutionary algorithms like the genetic algorithm (GA) developed by Holland
 
-What then about formal methods in the sense of CS?
+### What then about formal methods in the sense of CS?
 
 - Mathematical Tools: (Time and Space Complexity), Nondeterminism, Bisimulations, Parametricity, Coinduction, Fixpoints, (Co)Algebras, ...
 
