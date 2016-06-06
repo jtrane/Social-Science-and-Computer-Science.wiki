@@ -1,3 +1,7 @@
+### possible contributions of CS to other sciences
+
+(this is just a quick list ... could be good to discuss it)
+
 Algorithms
 
 Databases, Information retrieval
@@ -13,4 +17,6 @@ Formal Methods
 Logic
 
 Semantics of Programming Languages
+
+...
 
