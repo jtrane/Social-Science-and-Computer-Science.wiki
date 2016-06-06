@@ -2,11 +2,11 @@
 
 Here is a guess.
 
-* differential equations (motivated by physics, top down) 
+* differential equations (motivated by physics) 
 
 * game theory (as in economics)
 
-* Agent based modeling (ABM), multi agent systems (MAS): cellular automata (CA), Boolean nets (BN), artificial neural nets (NN) and evolutionary algorithms like the genetic algorithm (GA) developed by Holland
+* Agent based modeling, multi agent systems, cellular automata, Boolean nets, artificial neural nets, evolutionary algorithms, genetic algorithms
 
 ### What then about formal methods in the sense of CS?
 
